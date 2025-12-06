@@ -1,0 +1,253 @@
+/* Estilos Generales */
+body {
+    font-family: sans-serif;
+    background-color: #f4f7f6; /* Fondo gris muy claro */
+    margin: 0;
+    padding: 0;
+}
+
+/* --- 1. Header (Cabecera) --- */
+.main-header {
+    background-color: #2c3e50; /* Azul oscuro */
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* --- 2. Contenedor de Formularios --- */
+.forms-container {
+    display: flex;
+    align-items: center; 
+    gap: 5px; 
+    justify-content: center;
+    padding: 20px 50px 20px 50px;
+    flex-wrap: wrap; 
+}
+.forms-container2 {
+    display: flex;
+    align-items: center; 
+    gap: 5px; 
+    justify-content: center;
+    padding: 0px 20px 20px 50px;
+    flex-wrap: wrap; 
+}
+
+.form-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex: 1; 
+    min-width: 300px; 
+}
+
+/* Estilos de Elementos de Formulario */
+.form-card input[type="text"],
+.form-card select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Importante para que el padding no afecte el width: 100% */
+    font-size: 1em;
+}
+
+/* Estilos de Botones Diferenciados (Tus estilos originales) */
+.btn-doctor {
+    background-color: #2ecc71; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-patient {
+    background-color: #3498db; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-enferm {
+    background-color: orange; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-consult {
+    background-color: purple; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.input-consult {
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.select-group {
+    margin-bottom: 20px;
+    display: flex; 
+    flex-direction: row;
+    gap: 20px;
+}
+
+/* ------------------------------------------- */
+/* --- 3. MEJORAS EN LA SECCIÓN DE DATOS --- */
+/* ------------------------------------------- */
+
+.data-section {
+    padding: 30px 50px; /* Más padding para que respire */
+    background-color: white;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+    border-radius: 8px;
+    margin: 20px 50px;
+}
+.data-section h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- Barra de Controles (Búsqueda) --- */
+.controls-bar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center; /* Alinea verticalmente los elementos */
+}
+
+.controls-bar input[type="text"] {
+    flex-grow: 1; /* Permite que el input ocupe el espacio disponible */
+    padding: 10px;
+    border: 2px solid #bdc3c7; /* Borde más visible */
+    border-radius: 5px;
+    max-width: 400px;
+    transition: border-color 0.3s;
+}
+.controls-bar input[type="text"]:focus {
+    border-color: #3498db; /* Azul al enfocar */
+    outline: none;
+}
+
+.btn-search {
+    background-color: #3498db; /* Mismo azul que el paciente para consistencia */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-search:hover {
+    background-color: #2980b9;
+}
+
+
+/* --- Tabla de Registros --- */
+.table-responsive {
+    overflow-x: auto; /* Esencial para móviles: permite scroll horizontal */
+}
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px; /* Asegura un ancho mínimo para que sea legible en móviles */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.data-table thead {
+    background-color: #34495e; /* Azul oscuro para el encabezado */
+    color: white;
+}
+.data-table th {
+    padding: 15px 12px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    border: 1px solid #34495e;
+}
+
+.data-table tr.doctor {
+    background-color: #e6f7ff; /* Azul claro para Médicos */
+}
+.data-table tr.paciente {
+    background-color: #fff0f0; /* Rosa claro para Pacientes */
+}
+
+.data-table tbody tr:hover {
+    background-color: #ecf0f1; /* Resalta al pasar el ratón */
+}
+
+.data-table th, .data-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+/* Columna de Acciones más compacta */
+.data-table td:last-child {
+    width: 1%;
+    white-space: nowrap; /* Evita que los botones se envuelvan */
+}
+
+/* --- Botones de Acción (Ver/Eliminar) --- */
+.action-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+    font-size: 0.85em;
+    font-weight: bold;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.action-btn.view {
+    background-color: #f39c12; /* Naranja para Ver/Editar */
+    color: white;
+}
+.action-btn.view:hover {
+    background-color: #e67e22;
+}
+
+.action-btn.delete {
+    background-color: #e74c3c; /* Rojo para Eliminar */
+    color: white;
+}
+.action-btn.delete:hover {
+    background-color: #c0392b;
+}
+
+/* --- Media Queries para Responsive (Ajuste de la barra de búsqueda en móvil) --- */
+@media (max-width: 768px) {
+    .data-section {
+        padding: 20px 10px;
+        margin: 20px 10px;
+    }
+    .controls-bar {
+        flex-direction: column; /* Apila el input y el botón de búsqueda */
+    }
+    .controls-bar input[type="text"], .btn-search {
+        width: 100%;
+        max-width: 100%;
+    }
+}
